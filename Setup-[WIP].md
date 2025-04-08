@@ -1,8 +1,5 @@
 # Setup
 
-[Pre-Setup](https://github.com/HailStorm32/WEST-Lab-Capstone/wiki/Setup-%5BWIP%5D#pre-setup) 
-
-
 ***
 
 ## Software
